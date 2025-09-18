@@ -18,7 +18,7 @@ twitter: ''
 instagram: ''
 #pinterest: ''
 youtube: ''
-github-user: 'https://github.com/dashboard'
+github-user: 'mydribbble'
 #gitlab-user: ''
 #codepen: ''
 #steam: ''
@@ -32,7 +32,7 @@ tumblr: ''
 weibo: ''
 vk: ''
 blog_url: ''
-email: '250300681@ucaribe.edu.mx'
+email: 'mydribbble'
 messenger: ''
 
 social-links-order: [github-user, facebook, twitter, instagram, tumblr, pinterest, linkedin, youtube, vk, weibo, dribbble, messenger, blog_url, email]
@@ -86,7 +86,7 @@ social-links:
     url-pattern: pinterest.com/__USERNAME__
 
   - name: github-user
-    url-pattern: github.com/__USERNAME__
+    url-pattern: https://github.com/dashboard
     icon-class: fab fa-2x fa-github
 
   - name: gitlab-user
@@ -152,5 +152,5 @@ social-links:
 
   - name: email
     url-scheme: 'mailto:'
-    url-pattern: '__USERNAME__'
+    url-pattern: '250300681@ucaribe.edu.mx'
     icon-class: far fa-2x fa-envelope-open
