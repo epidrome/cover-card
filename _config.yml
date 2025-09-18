@@ -2,11 +2,11 @@
 remote_theme: epidrome/cover-card@main
 
 # Title and tag line
-title: 'My name'
-description: 'I am amazing.'
+title: Deysi Nayeli
+description: 'Soy de Innovacón Empresarial.'
 
 # Images
-avatar: 'avatar.jpg'
+avatar: 'foto'
 background: 'background.jpg'
 favicon: 'favicon.ico'
 
